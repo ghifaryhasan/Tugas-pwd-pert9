@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Biodata Pribadi</title>
+    <style>
+        body {
+            background-color: #e9f5ff;
+            font-family: Verdana;
+            color: #333;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+        p {
+            font-size: 18px;
+            margin-left: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Biodata Pribadi</h1>
+    <p>Nama: <b>M Ghifary Hasan Saputra</b></p>
+    <p>Universitas: <b>Universitas Indraprasta PGRI</b></p>
+    <p>Kelas: <b>R3E</b></p>
+    <p>NPM: <b>202433500283</b></p>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> :: CSS external :: </title>
+
+<link rel="stylesheet" type="text/css" href="Lanjutan.css" />
+
+</head>
+<body>
+    <h1>BIODATA DIRI</h1>
+    <table>
+    <tr>
+      <td><b>Nama</b></td>
+      <td>:</td>
+      <td>Muhammad Ghifary hasan saputra</td>
+    </tr>
+    <tr>
+      <td><b>NPM</b></td>
+      <td>:</td>
+      <td>202433500283</td>
+    </tr>
+        <tr>
+      <td><b>Kelas</b></td>
+      <td>:</td>
+      <td>R3E</td>
+    </tr>
+        </tr>
+        <tr>
+      <td><b>Prodi</b></td>
+      <td>:</td>
+      <td>Sistem Informasi</td>
+    </tr>
+  </table>
+</body>
+</html>
